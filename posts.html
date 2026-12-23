@@ -130,10 +130,11 @@
  }
  </style>
   <style data-post-index-reader-style="true">
-div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; padding:12px 20px; text-align:right; }
-div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; color:inherit; text-decoration:none; }
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>
   <meta property="og:title" content="글 목록 · 공덕 마사지 이벤트">
   <meta property="og:description" content="공덕 마사지 이벤트에 올라온 글 목록입니다.">
@@ -162,6 +163,10 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
       <p>전체 11개</p>
       <nav data-site-documents="true" aria-label="사이트 문서" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px 0"><a href="about.html">공덕 마사지 이벤트 – 상세 정보</a><a href="blog.html">공덕 마사지 이벤트 블로그</a></nav>
       <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/t3link-001-1oo4tpw.html">공덕 마사지 회차권, 싼 단가와 쓸 수 있는 횟수는 다르다</a>
+        <p class="post-item__summary">1회당 단가 할인율에 가려져 놓치기 쉬운 유효기간과 실제 소진 가능 횟수의 계산법을 분석하고, 묶음 결제 전 총지출 낭비를 줄이는 기준을 제시한다.</p>
+      </li>
       <li class="post-item">
         <a class="post-item__link" href="posts/compare-002-wlehw2.html">공덕 마사지 이벤트</a>
         <p class="post-item__summary">공덕 지역에서 진행되는 다양한 마사지 이벤트는 지친 몸과 마음의 피로를 풀고 휴식을 취하려는 분들에게 좋은 기회를 제공합니다. 직장인과 지역 주민 모두 편안하게 이용할 수 있도록 알찬 구성으로 준비</p>
@@ -201,10 +206,6 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
       <li class="post-item">
         <a class="post-item__link" href="posts/review-002-1oo4tpw.html">공덕 마사지 이벤트 조건별 비교와 합리적 선택 안내</a>
         <p class="post-item__summary">공덕역 인근에는 다양한 마사지 업소가 밀집해 있어 이벤트와 할인 조건이 업소마다 조금씩 다르게 운영된다. 처음 찾는 사람 입장에서는 어느 조건이 실제로 도움이 되는지 판단하기 어렵기 때문에, 비교 </p>
-      </li>
-      <li class="post-item">
-        <a class="post-item__link" href="posts/t3link-001-1oo4tpw.html">공덕 마사지 회차권, 싼 단가와 쓸 수 있는 횟수는 다르다</a>
-        <p class="post-item__summary">1회당 단가 할인율에 가려져 놓치기 쉬운 유효기간과 실제 소진 가능 횟수의 계산법을 분석하고, 묶음 결제 전 총지출 낭비를 줄이는 기준을 제시한다.</p>
       </li>
       </ul>
 
